@@ -1,0 +1,8 @@
+# 源码为 Keil 默认的 GBK 编码，不做换行/编码转换，保持字节不变
+*.c    -text
+*.h    -text
+*.s    -text
+
+*.md       text eol=lf
+*.uvprojx  text eol=crlf
+*.uvoptx   text eol=crlf
